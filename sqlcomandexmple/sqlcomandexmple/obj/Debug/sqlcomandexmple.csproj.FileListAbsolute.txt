@@ -1,0 +1,11 @@
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\bin\Debug\sqlcomandexmple.exe.config
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\bin\Debug\sqlcomandexmple.exe
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\bin\Debug\sqlcomandexmple.pdb
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.csproj.AssemblyReference.cache
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.Form1.resources
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.Properties.Resources.resources
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.csproj.GenerateResource.cache
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.csproj.CoreCompileInputs.cache
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.exe
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.pdb
+C:\Users\Ap\Desktop\c#practice\sqlcomandexmple\sqlcomandexmple\obj\Debug\sqlcomandexmple.exe.config
