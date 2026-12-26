@@ -1,0 +1,11 @@
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.csproj.AssemblyReference.cache
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.Form1.resources
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.Properties.Resources.resources
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.csproj.GenerateResource.cache
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.csproj.CoreCompileInputs.cache
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\bin\Debug\practice23dec.exe.config
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\bin\Debug\practice23dec.exe
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\bin\Debug\practice23dec.pdb
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.exe
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.pdb
+C:\Users\Ap\Desktop\c#practice\practice23dec\practice23dec\obj\Debug\practice23dec.exe.config
