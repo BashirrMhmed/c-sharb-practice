@@ -1,0 +1,11 @@
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\bin\Debug\Bank Account Management system.exe.config
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\bin\Debug\Bank Account Management system.exe
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\bin\Debug\Bank Account Management system.pdb
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.csproj.AssemblyReference.cache
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank_Account_Management_system.Form1.resources
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank_Account_Management_system.Properties.Resources.resources
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.csproj.GenerateResource.cache
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.csproj.CoreCompileInputs.cache
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.exe
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.pdb
+C:\Users\Ap\Desktop\c#practice\Bank Account Management system\Bank Account Management system\obj\Debug\Bank Account Management system.exe.config
